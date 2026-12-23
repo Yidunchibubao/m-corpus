@@ -1,0 +1,27 @@
+{
+  "aochildes": {
+    "sha256": "258f9966f2b85813f5cb30b0340f0536996bdfc955f58f0ed0f22a06b0d5a772",
+    "removed": 558,
+    "kept": 47443
+  },
+  "cbt": {
+    "sha256": "382dc379adaa9df255e7f4519c2eb498b031a6d1cb0ee3f8ca222d4a1618f554",
+    "removed": 671,
+    "kept": 22010
+  },
+  "children_stories": {
+    "sha256": "3e22370fa2377e6ba0afd0b10c8a27ecdee530070631fb2e83737e6a4d5c992c",
+    "removed": 401,
+    "kept": 11140
+  },
+  "gutenberg": {
+    "sha256": "65fae4b752f875bcbdb9bf3737e7fcb424cf7b632a895ea6bb9f1c97352a1ecb",
+    "removed": 825,
+    "kept": 39333
+  },
+  "simple_wikipedia": {
+    "sha256": "9c9e8d12807423158d6d97cf247b684d8ce220bb9c3aef2be603a1510bbd66df",
+    "removed": 2110,
+    "kept": 90376
+  }
+}
