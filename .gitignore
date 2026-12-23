@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.pt
+*.pth
+*.safetensors
+*.log
+/training/**/*
+!/training/**/
+!/training/**/*.py
+!/training/**/*.md
+!/training/sources.json
+!/training/study3/delay/training_source.txt
+/training/**/raw/
+/training/**/cache/
